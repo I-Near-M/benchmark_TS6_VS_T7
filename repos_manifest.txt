@@ -1,0 +1,7 @@
+bluesky | https://github.com/bluesky-social/social-app.git | 01977e287e27cc7ea341718891480436dad0ffcf
+kysely | https://github.com/kysely-org/kysely.git | a5bd19a8ebe2a6c22d4901b6cc7b9082b1419a76
+playwright | https://github.com/microsoft/playwright.git | b0e0b7b555e637cc8c0ce94dd98c3be153861333
+sentry | https://github.com/getsentry/sentry.git | 5f9e2893c92016888bba96f7824945acc422dfac
+tldraw | https://github.com/tldraw/tldraw.git | 61d3d99f9f679e525c2ffbadec115160534d0162
+type-fest | https://github.com/sindresorhus/type-fest.git | fb6bf5f00ee658e1dacc91cb9cd12d5abbbc499f
+vscode | https://github.com/microsoft/vscode.git | 0c93ff4ee96b5f522506fb4aa707cef06b3a2c3c

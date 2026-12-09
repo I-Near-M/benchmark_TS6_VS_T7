@@ -1,0 +1,6 @@
+repo,compiler,config_tag,iteration,exit_code,t_build_s,peak_rss_mb,llc_loads,llc_misses,llc_miss_rate_pct,e_pkg_j,e_dram_j,temp_before_c
+playwright,ts7,ts7_c4,1,0,2.68,1127.89,130174731,18581639,14.2744,61.3519,3.7706,39.0
+playwright,ts7,ts7_c4,2,0,2.67,1108.06,128008565,18320992,14.3123,60.9811,3.747,40.0
+playwright,ts7,ts7_c4,3,0,2.61,1116.92,115221720,16198901,14.0589,57.6533,3.4659,40.0
+playwright,ts7,ts7_c4,4,0,2.69,1130.25,130046685,18686404,14.369,61.5121,3.78,40.0
+playwright,ts7,ts7_c4,5,0,2.71,1088.64,127506830,18483686,14.4962,61.1135,3.7251,39.0

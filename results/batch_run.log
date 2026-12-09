@@ -1,0 +1,127 @@
+==========================================
+INICIANDO REPO: type-fest (N=30)
+==========================================
+[type-fest | ts6_default] Iter 1/30 -> rc=0 | t=111.76s | RSS=7081.64MB | PKG=1585.2666J | DRAM=129.0378J
+[type-fest | ts6_default] Iter 2/30 -> rc=0 | t=109.81s | RSS=7081.75MB | PKG=1567.1J | DRAM=127.5798J
+[type-fest | ts6_default] Iter 3/30 -> rc=0 | t=111.85s | RSS=7082.41MB | PKG=1592.1959J | DRAM=129.1317J
+[type-fest | ts6_default] Iter 4/30 -> rc=0 | t=111.07s | RSS=7086.17MB | PKG=1583.1917J | DRAM=128.6982J
+[type-fest | ts6_default] Iter 5/30 -> rc=0 | t=110.82s | RSS=7081.73MB | PKG=1586.2781J | DRAM=128.3863J
+[type-fest | ts6_default] Iter 6/30 -> rc=0 | t=110.37s | RSS=7086.61MB | PKG=1585.2358J | DRAM=128.1755J
+[type-fest | ts6_default] Iter 7/30 -> rc=0 | t=111.04s | RSS=7083.87MB | PKG=1589.8779J | DRAM=128.6054J
+[type-fest | ts6_default] Iter 8/30 -> rc=0 | t=112.35s | RSS=7078.25MB | PKG=1605.176J | DRAM=129.5625J
+[type-fest | ts6_default] Iter 9/30 -> rc=0 | t=111.06s | RSS=7085.02MB | PKG=1594.526J | DRAM=128.6674J
+[type-fest | ts6_default] Iter 10/30 -> rc=0 | t=110.58s | RSS=7086.8MB | PKG=1582.0466J | DRAM=128.2844J
+[type-fest | ts6_default] Iter 11/30 -> rc=0 | t=112.62s | RSS=7085.38MB | PKG=1611.1906J | DRAM=129.7219J
+[type-fest | ts6_default] Iter 12/30 -> rc=0 | t=110.97s | RSS=7085.61MB | PKG=1593.7436J | DRAM=128.509J
+[type-fest | ts6_default] Iter 13/30 -> rc=0 | t=110.82s | RSS=7081.12MB | PKG=1589.3287J | DRAM=128.4198J
+[type-fest | ts6_default] Iter 14/30 -> rc=0 | t=111.61s | RSS=7086.54MB | PKG=1594.4799J | DRAM=128.9527J
+[type-fest | ts6_default] Iter 15/30 -> rc=0 | t=111.62s | RSS=7083.15MB | PKG=1601.2139J | DRAM=129.0085J
+[type-fest | ts6_default] Iter 16/30 -> rc=0 | t=111.61s | RSS=7081.53MB | PKG=1600.6157J | DRAM=128.9407J
+[type-fest | ts6_default] Iter 17/30 -> rc=0 | t=110.68s | RSS=7084.86MB | PKG=1587.9868J | DRAM=128.3426J
+[type-fest | ts6_default] Iter 18/30 -> rc=0 | t=110.48s | RSS=7082.21MB | PKG=1589.4374J | DRAM=128.2719J
+[type-fest | ts6_default] Iter 19/30 -> rc=0 | t=111.34s | RSS=7083.98MB | PKG=1598.5993J | DRAM=128.7977J
+[type-fest | ts6_default] Iter 20/30 -> rc=0 | t=112.08s | RSS=7086.17MB | PKG=1602.7606J | DRAM=129.3491J
+[type-fest | ts6_default] Iter 21/30 -> rc=0 | t=111.11s | RSS=7084.03MB | PKG=1590.4189J | DRAM=128.5674J
+[type-fest | ts6_default] Iter 22/30 -> rc=0 | t=111.82s | RSS=7081.8MB | PKG=1601.1298J | DRAM=129.1332J
+[type-fest | ts6_default] Iter 23/30 -> rc=0 | t=110.05s | RSS=7082.8MB | PKG=1577.0745J | DRAM=127.871J
+[type-fest | ts6_default] Iter 24/30 -> rc=0 | t=111.47s | RSS=7083.44MB | PKG=1592.0792J | DRAM=128.8175J
+[type-fest | ts6_default] Iter 25/30 -> rc=0 | t=110.2s | RSS=7083.96MB | PKG=1583.0367J | DRAM=127.967J
+[type-fest | ts6_default] Iter 26/30 -> rc=0 | t=110.61s | RSS=7080.92MB | PKG=1585.849J | DRAM=128.3026J
+[type-fest | ts6_default] Iter 27/30 -> rc=0 | t=110.18s | RSS=7083.31MB | PKG=1583.4429J | DRAM=127.9023J
+[type-fest | ts6_default] Iter 28/30 -> rc=0 | t=110.81s | RSS=7082.68MB | PKG=1592.1983J | DRAM=128.3794J
+[type-fest | ts6_default] Iter 29/30 -> rc=0 | t=110.78s | RSS=7084.59MB | PKG=1591.5029J | DRAM=128.4693J
+[type-fest | ts6_default] Iter 30/30 -> rc=0 | t=110.83s | RSS=7084.52MB | PKG=1590.7781J | DRAM=128.441J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/type-fest/ts6_default/summary_20261125_081052.csv
+[type-fest | ts7_single] Iter 1/30 -> rc=0 | t=45.76s | RSS=6746.8MB | PKG=626.3778J | DRAM=44.8013J
+[type-fest | ts7_single] Iter 2/30 -> rc=0 | t=45.76s | RSS=6688.31MB | PKG=630.1358J | DRAM=45.0927J
+[type-fest | ts7_single] Iter 3/30 -> rc=0 | t=45.43s | RSS=6822.47MB | PKG=622.6675J | DRAM=44.3766J
+[type-fest | ts7_single] Iter 4/30 -> rc=0 | t=45.64s | RSS=6834.47MB | PKG=623.1573J | DRAM=44.5441J
+[type-fest | ts7_single] Iter 5/30 -> rc=0 | t=45.4s | RSS=6776.62MB | PKG=623.0975J | DRAM=44.6093J
+[type-fest | ts7_single] Iter 6/30 -> rc=0 | t=45.69s | RSS=6685.35MB | PKG=629.3134J | DRAM=45.2404J
+[type-fest | ts7_single] Iter 7/30 -> rc=0 | t=45.62s | RSS=6679.19MB | PKG=628.1215J | DRAM=45.2116J
+[type-fest | ts7_single] Iter 8/30 -> rc=0 | t=45.44s | RSS=6770.98MB | PKG=624.2905J | DRAM=44.7037J
+[type-fest | ts7_single] Iter 9/30 -> rc=0 | t=45.91s | RSS=6715.62MB | PKG=633.6875J | DRAM=45.4314J
+[type-fest | ts7_single] Iter 10/30 -> rc=0 | t=45.51s | RSS=6813.94MB | PKG=623.2706J | DRAM=44.6724J
+[type-fest | ts7_single] Iter 11/30 -> rc=0 | t=45.48s | RSS=6745.8MB | PKG=621.7642J | DRAM=44.5834J
+[type-fest | ts7_single] Iter 12/30 -> rc=0 | t=45.66s | RSS=6809.45MB | PKG=624.3058J | DRAM=44.621J
+[type-fest | ts7_single] Iter 13/30 -> rc=0 | t=45.71s | RSS=6898.14MB | PKG=622.2011J | DRAM=44.3613J
+[type-fest | ts7_single] Iter 14/30 -> rc=0 | t=45.71s | RSS=6817.25MB | PKG=625.1138J | DRAM=44.5518J
+[type-fest | ts7_single] Iter 15/30 -> rc=0 | t=45.9s | RSS=6965.57MB | PKG=635.2041J | DRAM=45.6073J
+[type-fest | ts7_single] Iter 16/30 -> rc=0 | t=45.57s | RSS=6712.07MB | PKG=627.3253J | DRAM=45.1555J
+[type-fest | ts7_single] Iter 17/30 -> rc=0 | t=45.57s | RSS=6854.05MB | PKG=621.4172J | DRAM=44.3013J
+[type-fest | ts7_single] Iter 18/30 -> rc=0 | t=45.32s | RSS=6899.6MB | PKG=617.3297J | DRAM=44.0363J
+[type-fest | ts7_single] Iter 19/30 -> rc=0 | t=45.55s | RSS=6899.43MB | PKG=619.1769J | DRAM=44.2924J
+[type-fest | ts7_single] Iter 20/30 -> rc=0 | t=45.84s | RSS=6800.2MB | PKG=628.8417J | DRAM=44.7921J
+[type-fest | ts7_single] Iter 21/30 -> rc=0 | t=45.62s | RSS=6763.91MB | PKG=624.416J | DRAM=44.8036J
+[type-fest | ts7_single] Iter 22/30 -> rc=0 | t=45.38s | RSS=6797.18MB | PKG=624.5076J | DRAM=44.4495J
+[type-fest | ts7_single] Iter 23/30 -> rc=0 | t=45.52s | RSS=6921.73MB | PKG=617.9393J | DRAM=44.1168J
+[type-fest | ts7_single] Iter 24/30 -> rc=0 | t=45.42s | RSS=6814.6MB | PKG=621.7527J | DRAM=44.4976J
+[type-fest | ts7_single] Iter 25/30 -> rc=0 | t=45.82s | RSS=6800.11MB | PKG=626.0961J | DRAM=44.8067J
+[type-fest | ts7_single] Iter 26/30 -> rc=0 | t=45.86s | RSS=6924.69MB | PKG=633.6755J | DRAM=45.6381J
+[type-fest | ts7_single] Iter 27/30 -> rc=0 | t=45.61s | RSS=6889.9MB | PKG=619.4467J | DRAM=44.3119J
+[type-fest | ts7_single] Iter 28/30 -> rc=0 | t=45.95s | RSS=6680.03MB | PKG=629.2511J | DRAM=45.4456J
+[type-fest | ts7_single] Iter 29/30 -> rc=0 | t=45.36s | RSS=7146.71MB | PKG=611.2074J | DRAM=43.272J
+[type-fest | ts7_single] Iter 30/30 -> rc=0 | t=45.55s | RSS=6795.58MB | PKG=625.2407J | DRAM=44.7206J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/type-fest/ts7_single/summary_20261125_090816.csv
+[type-fest | ts7_c4] Iter 1/30 -> rc=0 | t=19.14s | RSS=8778.61MB | PKG=456.1365J | DRAM=30.3579J
+[type-fest | ts7_c4] Iter 2/30 -> rc=0 | t=18.88s | RSS=8591.88MB | PKG=441.3495J | DRAM=28.8306J
+[type-fest | ts7_c4] Iter 3/30 -> rc=0 | t=19.49s | RSS=8996.88MB | PKG=463.0617J | DRAM=30.9515J
+[type-fest | ts7_c4] Iter 4/30 -> rc=0 | t=18.78s | RSS=8744.42MB | PKG=436.201J | DRAM=28.1225J
+[type-fest | ts7_c4] Iter 5/30 -> rc=0 | t=19.15s | RSS=8637.48MB | PKG=455.5602J | DRAM=30.2039J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 6/30 -> rc=0 | t=19.03s | RSS=8892.73MB | PKG=440.8137J | DRAM=28.4709J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 7/30 -> rc=0 | t=19.35s | RSS=9546.46MB | PKG=443.7666J | DRAM=28.5942J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 8/30 -> rc=0 | t=19.04s | RSS=8501.3MB | PKG=452.5541J | DRAM=30.0541J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 9/30 -> rc=0 | t=19.19s | RSS=8779.32MB | PKG=458.3684J | DRAM=30.4762J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 10/30 -> rc=0 | t=19.61s | RSS=9647.2MB | PKG=459.2625J | DRAM=30.1266J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 11/30 -> rc=0 | t=18.89s | RSS=8595.49MB | PKG=442.4109J | DRAM=28.929J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 12/30 -> rc=0 | t=18.82s | RSS=8673.4MB | PKG=439.6298J | DRAM=28.5912J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 13/30 -> rc=0 | t=19.97s | RSS=9708.88MB | PKG=472.2852J | DRAM=31.3624J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 14/30 -> rc=0 | t=20.0s | RSS=9500.33MB | PKG=471.6269J | DRAM=31.6043J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 15/30 -> rc=0 | t=19.34s | RSS=9461.23MB | PKG=438.2805J | DRAM=28.2054J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 16/30 -> rc=0 | t=19.45s | RSS=9606.22MB | PKG=453.3313J | DRAM=29.564J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 17/30 -> rc=0 | t=19.92s | RSS=9495.32MB | PKG=471.1164J | DRAM=31.3827J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 18/30 -> rc=0 | t=19.22s | RSS=8707.01MB | PKG=458.3184J | DRAM=30.4146J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 19/30 -> rc=0 | t=18.8s | RSS=8536.04MB | PKG=440.7J | DRAM=28.6115J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 20/30 -> rc=0 | t=19.82s | RSS=9436.96MB | PKG=469.8268J | DRAM=31.3456J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 21/30 -> rc=0 | t=19.5s | RSS=9669.11MB | PKG=455.9987J | DRAM=29.8849J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 22/30 -> rc=0 | t=19.22s | RSS=9478.83MB | PKG=436.7646J | DRAM=27.932J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 23/30 -> rc=0 | t=19.55s | RSS=9003.11MB | PKG=463.8618J | DRAM=30.9764J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 24/30 -> rc=0 | t=19.09s | RSS=9516.01MB | PKG=432.7233J | DRAM=27.8133J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 25/30 -> rc=0 | t=19.84s | RSS=9643.12MB | PKG=469.1392J | DRAM=31.1355J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 26/30 -> rc=0 | t=18.9s | RSS=8754.21MB | PKG=438.9835J | DRAM=28.3227J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 27/30 -> rc=0 | t=18.78s | RSS=8671.96MB | PKG=440.172J | DRAM=28.5414J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 28/30 -> rc=0 | t=19.1s | RSS=8492.63MB | PKG=454.5905J | DRAM=29.9781J
+[COOLDOWN] Temp 47.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 29/30 -> rc=0 | t=19.27s | RSS=9600.63MB | PKG=442.8777J | DRAM=28.4568J
+[COOLDOWN] Temp 46.0°C > 45.0°C. Esperando enfriamiento...
+[type-fest | ts7_c4] Iter 30/30 -> rc=0 | t=19.28s | RSS=8852.44MB | PKG=459.1473J | DRAM=30.5151J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/type-fest/ts7_c4/summary_20261125_093256.csv
+==========================================
+INICIANDO REPO: kysely (N=30)
+==========================================

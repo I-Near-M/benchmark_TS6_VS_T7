@@ -1,0 +1,6 @@
+repo,compiler,config_tag,iteration,exit_code,t_build_s,peak_rss_mb,llc_loads,llc_misses,llc_miss_rate_pct,e_pkg_j,e_dram_j,temp_before_c
+playwright,ts6,ts6_default,1,0,17.87,1169.34,616000009,48191857,7.8234,281.5577,19.1352,41.0
+playwright,ts6,ts6_default,2,0,18.03,1138.41,616331261,47017696,7.6286,282.6478,19.1362,41.0
+playwright,ts6,ts6_default,3,0,17.65,1138.69,618139413,47110003,7.6213,278.1737,18.9108,41.0
+playwright,ts6,ts6_default,4,0,17.79,1118.57,599345567,47941310,7.9989,280.7036,19.0611,41.0
+playwright,ts6,ts6_default,5,0,17.51,1219.78,587639180,41465558,7.0563,271.8915,18.3494,41.0

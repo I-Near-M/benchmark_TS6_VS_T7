@@ -1,0 +1,14 @@
+# Repositorios clonados (se reproducen con repos_manifest.txt)
+repos/
+
+# Dependencias pesadas de los compiladores
+compilers/**/node_modules/
+
+# Archivos crudos intermedios por iteración (se conservan los summary_*.csv y analysis/)
+results/**/eb_iter_*.csv
+results/**/perf_iter_*.csv
+results/**/time_iter_*.txt
+
+# Temporales de Python
+__pycache__/
+*.pyc

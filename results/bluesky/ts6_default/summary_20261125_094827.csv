@@ -1,0 +1,6 @@
+repo,compiler,config_tag,iteration,exit_code,t_build_s,peak_rss_mb,llc_loads,llc_misses,llc_miss_rate_pct,e_pkg_j,e_dram_j,temp_before_c
+bluesky,ts6,ts6_default,1,0,39.93,2315.03,1163611218,94897484,8.1554,564.7335,39.6956,40.0
+bluesky,ts6,ts6_default,2,0,39.83,2289.74,1165712434,95211243,8.1676,564.3793,39.5988,39.0
+bluesky,ts6,ts6_default,3,0,40.39,2314.77,1177063863,95182520,8.0864,571.2264,40.0735,40.0
+bluesky,ts6,ts6_default,4,0,39.88,2292.05,1193452834,95393679,7.9931,565.4409,39.7017,41.0
+bluesky,ts6,ts6_default,5,0,39.84,2291.88,1192478090,95266766,7.989,565.4699,39.6047,41.0

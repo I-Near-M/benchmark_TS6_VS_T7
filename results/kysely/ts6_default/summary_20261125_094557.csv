@@ -1,0 +1,4 @@
+repo,compiler,config_tag,iteration,exit_code,t_build_s,peak_rss_mb,llc_loads,llc_misses,llc_miss_rate_pct,e_pkg_j,e_dram_j,temp_before_c
+kysely,ts6,ts6_default,1,0,4.49,368.37,160567669,8634211,5.3773,78.9544,4.7556,45.0
+kysely,ts6,ts6_default,2,0,4.41,370.56,160658232,8786005,5.4688,77.9025,4.7111,44.0
+kysely,ts6,ts6_default,3,0,4.43,370.28,159661810,8684643,5.4394,77.9236,4.7065,44.0

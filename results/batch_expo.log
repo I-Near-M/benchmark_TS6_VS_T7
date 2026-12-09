@@ -1,0 +1,144 @@
+==========================================
+INICIANDO REPO: kysely (N=5)
+==========================================
+[kysely | ts6_default] Iter 1/5 -> rc=0 | t=4.49s | RSS=366.09MB | PKG=78.4495J | DRAM=4.7532J
+[kysely | ts6_default] Iter 2/5 -> rc=0 | t=4.46s | RSS=368.94MB | PKG=78.4197J | DRAM=4.7429J
+[kysely | ts6_default] Iter 3/5 -> rc=0 | t=4.49s | RSS=368.59MB | PKG=78.2098J | DRAM=4.7405J
+[kysely | ts6_default] Iter 4/5 -> rc=0 | t=4.44s | RSS=369.02MB | PKG=78.1455J | DRAM=4.7374J
+[kysely | ts6_default] Iter 5/5 -> rc=0 | t=4.43s | RSS=369.12MB | PKG=77.4592J | DRAM=4.6779J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/kysely/ts6_default/summary_20261125_094657.csv
+[kysely | ts7_single] Iter 1/5 -> rc=0 | t=1.49s | RSS=212.12MB | PKG=19.6754J | DRAM=1.3426J
+[kysely | ts7_single] Iter 2/5 -> rc=0 | t=1.49s | RSS=210.62MB | PKG=19.5114J | DRAM=1.3247J
+[kysely | ts7_single] Iter 3/5 -> rc=0 | t=1.48s | RSS=217.25MB | PKG=19.7047J | DRAM=1.3491J
+[kysely | ts7_single] Iter 4/5 -> rc=0 | t=1.48s | RSS=207.62MB | PKG=19.6824J | DRAM=1.3469J
+[kysely | ts7_single] Iter 5/5 -> rc=0 | t=1.49s | RSS=209.75MB | PKG=19.5485J | DRAM=1.3337J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/kysely/ts7_single/summary_20261125_094738.csv
+[kysely | ts7_c4] Iter 1/5 -> rc=0 | t=0.91s | RSS=267.38MB | PKG=16.6547J | DRAM=1.0427J
+[kysely | ts7_c4] Iter 2/5 -> rc=0 | t=0.91s | RSS=268.38MB | PKG=16.7704J | DRAM=1.0545J
+[kysely | ts7_c4] Iter 3/5 -> rc=0 | t=0.91s | RSS=267.5MB | PKG=16.768J | DRAM=1.0524J
+[kysely | ts7_c4] Iter 4/5 -> rc=0 | t=0.89s | RSS=272.25MB | PKG=16.4576J | DRAM=1.0388J
+[kysely | ts7_c4] Iter 5/5 -> rc=0 | t=0.87s | RSS=280.38MB | PKG=16.2126J | DRAM=1.0185J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/kysely/ts7_c4/summary_20261125_094804.csv
+==========================================
+INICIANDO REPO: bluesky (N=5)
+==========================================
+[bluesky | ts6_default] Iter 1/5 -> rc=0 | t=39.93s | RSS=2315.03MB | PKG=564.7335J | DRAM=39.6956J
+[bluesky | ts6_default] Iter 2/5 -> rc=0 | t=39.83s | RSS=2289.74MB | PKG=564.3793J | DRAM=39.5988J
+[bluesky | ts6_default] Iter 3/5 -> rc=0 | t=40.39s | RSS=2314.77MB | PKG=571.2264J | DRAM=40.0735J
+[bluesky | ts6_default] Iter 4/5 -> rc=0 | t=39.88s | RSS=2292.05MB | PKG=565.4409J | DRAM=39.7017J
+[bluesky | ts6_default] Iter 5/5 -> rc=0 | t=39.84s | RSS=2291.88MB | PKG=565.4699J | DRAM=39.6047J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/bluesky/ts6_default/summary_20261125_094827.csv
+[bluesky | ts7_single] Iter 1/5 -> rc=0 | t=14.17s | RSS=1492.65MB | PKG=183.6054J | DRAM=12.4324J
+[bluesky | ts7_single] Iter 2/5 -> rc=0 | t=14.17s | RSS=1494.46MB | PKG=183.1683J | DRAM=12.4578J
+[bluesky | ts7_single] Iter 3/5 -> rc=0 | t=14.22s | RSS=1488.93MB | PKG=182.697J | DRAM=12.416J
+[bluesky | ts7_single] Iter 4/5 -> rc=0 | t=14.18s | RSS=1501.19MB | PKG=182.2719J | DRAM=12.3777J
+[bluesky | ts7_single] Iter 5/5 -> rc=0 | t=14.14s | RSS=1492.79MB | PKG=181.7618J | DRAM=12.3365J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/bluesky/ts7_single/summary_20261125_095206.csv
+[bluesky | ts7_c4] Iter 1/5 -> rc=0 | t=6.87s | RSS=2415.25MB | PKG=162.9716J | DRAM=9.9464J
+[bluesky | ts7_c4] Iter 2/5 -> rc=0 | t=6.49s | RSS=2391.25MB | PKG=155.2597J | DRAM=9.5045J
+[bluesky | ts7_c4] Iter 3/5 -> rc=0 | t=6.5s | RSS=2400.34MB | PKG=154.2942J | DRAM=9.4858J
+[bluesky | ts7_c4] Iter 4/5 -> rc=0 | t=6.55s | RSS=2547.05MB | PKG=159.227J | DRAM=9.8472J
+[bluesky | ts7_c4] Iter 5/5 -> rc=0 | t=6.37s | RSS=2451.99MB | PKG=150.7913J | DRAM=9.2241J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/bluesky/ts7_c4/summary_20261125_095336.csv
+==========================================
+INICIANDO REPO: playwright (N=5)
+==========================================
+[playwright | ts6_default] Iter 1/5 -> rc=0 | t=17.87s | RSS=1169.34MB | PKG=281.5577J | DRAM=19.1352J
+[playwright | ts6_default] Iter 2/5 -> rc=0 | t=18.03s | RSS=1138.41MB | PKG=282.6478J | DRAM=19.1362J
+[playwright | ts6_default] Iter 3/5 -> rc=0 | t=17.65s | RSS=1138.69MB | PKG=278.1737J | DRAM=18.9108J
+[playwright | ts6_default] Iter 4/5 -> rc=0 | t=17.79s | RSS=1118.57MB | PKG=280.7036J | DRAM=19.0611J
+[playwright | ts6_default] Iter 5/5 -> rc=0 | t=17.51s | RSS=1219.78MB | PKG=271.8915J | DRAM=18.3494J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/playwright/ts6_default/summary_20261125_095428.csv
+[playwright | ts7_single] Iter 1/5 -> rc=0 | t=5.55s | RSS=776.46MB | PKG=71.539J | DRAM=4.8155J
+[playwright | ts7_single] Iter 2/5 -> rc=0 | t=5.58s | RSS=790.63MB | PKG=71.6198J | DRAM=4.8077J
+[playwright | ts7_single] Iter 3/5 -> rc=0 | t=5.55s | RSS=798.23MB | PKG=72.3531J | DRAM=4.8903J
+[playwright | ts7_single] Iter 4/5 -> rc=0 | t=5.61s | RSS=787.35MB | PKG=74.0156J | DRAM=4.9934J
+[playwright | ts7_single] Iter 5/5 -> rc=0 | t=5.56s | RSS=791.45MB | PKG=71.3065J | DRAM=4.8004J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/playwright/ts7_single/summary_20261125_095615.csv
+[playwright | ts7_c4] Iter 1/5 -> rc=0 | t=2.68s | RSS=1127.89MB | PKG=61.3519J | DRAM=3.7706J
+[playwright | ts7_c4] Iter 2/5 -> rc=0 | t=2.67s | RSS=1108.06MB | PKG=60.9811J | DRAM=3.747J
+[playwright | ts7_c4] Iter 3/5 -> rc=0 | t=2.61s | RSS=1116.92MB | PKG=57.6533J | DRAM=3.4659J
+[playwright | ts7_c4] Iter 4/5 -> rc=0 | t=2.69s | RSS=1130.25MB | PKG=61.5121J | DRAM=3.78J
+[playwright | ts7_c4] Iter 5/5 -> rc=0 | t=2.71s | RSS=1088.64MB | PKG=61.1135J | DRAM=3.7251J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/playwright/ts7_c4/summary_20261125_095702.csv
+==========================================
+INICIANDO REPO: tldraw (N=5)
+==========================================
+[tldraw | ts6_default] Iter 1/5 -> rc=0 | t=18.15s | RSS=812.66MB | PKG=274.9736J | DRAM=18.9922J
+[tldraw | ts6_default] Iter 2/5 -> rc=0 | t=4.08s | RSS=464.06MB | PKG=61.6569J | DRAM=4.0918J
+[tldraw | ts6_default] Iter 3/5 -> rc=0 | t=4.06s | RSS=464.73MB | PKG=61.6152J | DRAM=4.0801J
+[tldraw | ts6_default] Iter 4/5 -> rc=0 | t=3.99s | RSS=464.36MB | PKG=60.3434J | DRAM=4.013J
+[tldraw | ts6_default] Iter 5/5 -> rc=0 | t=4.0s | RSS=463.83MB | PKG=60.7312J | DRAM=4.0162J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/tldraw/ts6_default/summary_20261125_095734.csv
+[tldraw | ts7_single] Iter 1/5 -> rc=0 | t=6.75s | RSS=775.12MB | PKG=87.379J | DRAM=5.8366J
+[tldraw | ts7_single] Iter 2/5 -> rc=0 | t=1.89s | RSS=256.62MB | PKG=22.8897J | DRAM=1.5915J
+[tldraw | ts7_single] Iter 3/5 -> rc=0 | t=1.9s | RSS=252.0MB | PKG=23.6341J | DRAM=1.6375J
+[tldraw | ts7_single] Iter 4/5 -> rc=0 | t=1.89s | RSS=253.0MB | PKG=23.2774J | DRAM=1.6133J
+[tldraw | ts7_single] Iter 5/5 -> rc=0 | t=1.86s | RSS=255.38MB | PKG=22.877J | DRAM=1.5965J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/tldraw/ts7_single/summary_20261125_095827.csv
+[tldraw | ts7_c4] Iter 1/5 -> rc=0 | t=0.92s | RSS=296.88MB | PKG=15.8975J | DRAM=1.0051J
+[tldraw | ts7_c4] Iter 2/5 -> rc=0 | t=0.92s | RSS=279.62MB | PKG=15.5408J | DRAM=0.9966J
+[tldraw | ts7_c4] Iter 3/5 -> rc=0 | t=0.91s | RSS=285.25MB | PKG=15.2737J | DRAM=0.9771J
+[tldraw | ts7_c4] Iter 4/5 -> rc=0 | t=0.94s | RSS=298.88MB | PKG=16.8417J | DRAM=1.0767J
+[tldraw | ts7_c4] Iter 5/5 -> rc=0 | t=0.91s | RSS=292.62MB | PKG=15.8134J | DRAM=1.0053J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/tldraw/ts7_c4/summary_20261125_095900.csv
+==========================================
+INICIANDO REPO: vscode (N=5)
+==========================================
+[vscode | ts6_default] Iter 1/5 -> rc=134 | t=272.78s | RSS=8387.94MB | PKG=3858.8123J | DRAM=273.775J
+[vscode | ts6_default] Iter 2/5 -> rc=134 | t=157.06s | RSS=8398.2MB | PKG=2384.3658J | DRAM=188.1665J
+[vscode | ts6_default] Iter 3/5 -> rc=134 | t=157.46s | RSS=8405.31MB | PKG=2478.1416J | DRAM=195.0853J
+[vscode | ts6_default] Iter 4/5 -> rc=134 | t=158.04s | RSS=8396.08MB | PKG=2483.9883J | DRAM=196.1913J
+[vscode | ts6_default] Iter 5/5 -> rc=134 | t=154.11s | RSS=8418.99MB | PKG=2441.256J | DRAM=192.7109J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/vscode/ts6_default/summary_20261125_095923.csv
+[vscode | ts7_single] Iter 1/5 -> rc=1 | t=96.49s | RSS=10383.74MB | PKG=1229.893J | DRAM=85.1188J
+[vscode | ts7_single] Iter 2/5 -> rc=1 | t=96.24s | RSS=10415.94MB | PKG=1225.5164J | DRAM=84.8794J
+[vscode | ts7_single] Iter 3/5 -> rc=1 | t=96.39s | RSS=10150.49MB | PKG=1233.7626J | DRAM=86.07J
+[vscode | ts7_single] Iter 4/5 -> rc=1 | t=96.36s | RSS=10268.97MB | PKG=1229.3472J | DRAM=85.4445J
+[vscode | ts7_single] Iter 5/5 -> rc=1 | t=95.97s | RSS=10502.11MB | PKG=1215.4086J | DRAM=84.5422J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/vscode/ts7_single/summary_20261125_101442.csv
+[vscode | ts7_c4] Iter 1/5 -> rc=1 | t=34.22s | RSS=12388.75MB | PKG=767.8048J | DRAM=50.2943J
+[vscode | ts7_c4] Iter 2/5 -> rc=1 | t=34.3s | RSS=12380.34MB | PKG=772.696J | DRAM=50.5677J
+[vscode | ts7_c4] Iter 3/5 -> rc=1 | t=34.25s | RSS=12398.03MB | PKG=765.4996J | DRAM=49.8853J
+[vscode | ts7_c4] Iter 4/5 -> rc=1 | t=35.27s | RSS=11777.23MB | PKG=804.8808J | DRAM=51.9991J
+[vscode | ts7_c4] Iter 5/5 -> rc=1 | t=34.19s | RSS=12417.47MB | PKG=768.1614J | DRAM=49.8858J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/vscode/ts7_c4/summary_20261125_102302.csv
+==========================================
+INICIANDO REPO: sentry (N=5)
+==========================================
+[sentry | ts6_default] Iter 1/5 -> rc=2 | t=231.56s | RSS=5801.54MB | PKG=3017.1138J | DRAM=258.1343J
+[sentry | ts6_default] Iter 2/5 -> rc=2 | t=235.75s | RSS=5801.51MB | PKG=3067.5794J | DRAM=260.9005J
+[sentry | ts6_default] Iter 3/5 -> rc=2 | t=232.05s | RSS=5799.39MB | PKG=3011.2543J | DRAM=257.9026J
+[sentry | ts6_default] Iter 4/5 -> rc=2 | t=232.68s | RSS=5544.25MB | PKG=3040.2837J | DRAM=260.0822J
+[sentry | ts6_default] Iter 5/5 -> rc=2 | t=233.21s | RSS=5801.65MB | PKG=3026.3877J | DRAM=259.6594J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/sentry/ts6_default/summary_20261125_102613.csv
+[sentry | ts7_single] Iter 1/5 -> rc=1 | t=59.26s | RSS=5322.37MB | PKG=767.5421J | DRAM=52.9196J
+[sentry | ts7_single] Iter 2/5 -> rc=1 | t=58.94s | RSS=5318.33MB | PKG=766.6492J | DRAM=52.9058J
+[sentry | ts7_single] Iter 3/5 -> rc=1 | t=59.2s | RSS=5070.36MB | PKG=765.0144J | DRAM=52.6346J
+[sentry | ts7_single] Iter 4/5 -> rc=1 | t=58.69s | RSS=5189.52MB | PKG=762.6548J | DRAM=52.5861J
+[sentry | ts7_single] Iter 5/5 -> rc=1 | t=58.89s | RSS=4999.45MB | PKG=751.9003J | DRAM=51.2808J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/sentry/ts7_single/summary_20261125_104558.csv
+[sentry | ts7_c4] Iter 1/5 -> rc=1 | t=24.89s | RSS=7431.88MB | PKG=592.2684J | DRAM=36.6465J
+[sentry | ts7_c4] Iter 2/5 -> rc=1 | t=25.23s | RSS=7653.1MB | PKG=612.5126J | DRAM=38.7352J
+[sentry | ts7_c4] Iter 3/5 -> rc=1 | t=25.17s | RSS=7506.8MB | PKG=603.2529J | DRAM=37.1277J
+[sentry | ts7_c4] Iter 4/5 -> rc=1 | t=25.35s | RSS=7622.62MB | PKG=615.0336J | DRAM=38.5875J
+[sentry | ts7_c4] Iter 5/5 -> rc=1 | t=25.36s | RSS=7770.84MB | PKG=619.4885J | DRAM=39.3864J
+
+Resumen guardado en: /home/lab/benchmark_ts/results/sentry/ts7_c4/summary_20261125_105112.csv

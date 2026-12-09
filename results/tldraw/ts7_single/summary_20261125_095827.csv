@@ -1,0 +1,6 @@
+repo,compiler,config_tag,iteration,exit_code,t_build_s,peak_rss_mb,llc_loads,llc_misses,llc_miss_rate_pct,e_pkg_j,e_dram_j,temp_before_c
+tldraw,ts7,ts7_single,1,0,6.75,775.12,86325810,7914590,9.1683,87.379,5.8366,39.0
+tldraw,ts7,ts7_single,2,0,1.89,256.62,10877834,911403,8.3785,22.8897,1.5915,39.0
+tldraw,ts7,ts7_single,3,0,1.9,252.0,11753004,1124738,9.5698,23.6341,1.6375,39.0
+tldraw,ts7,ts7_single,4,0,1.89,253.0,11230528,1005496,8.9532,23.2774,1.6133,39.0
+tldraw,ts7,ts7_single,5,0,1.86,255.38,11097917,929470,8.3752,22.877,1.5965,39.0
